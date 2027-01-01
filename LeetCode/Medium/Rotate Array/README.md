@@ -8,11 +8,13 @@
 | **Solved On** | January 1, 2027 |
 | **Link** | [View Problem](https://leetcode.com/problems/rotate-array/) |
 | **Runtime** | 5 ms |
-| **Memory** | 268.5 MB |
+| **Memory** | 268.4 MB |
 
 ## Approach
 
 Splits the array into 2 halves A and B so the array is AB and right shift makes it BA. Then uses the identity that (AB)' = B'A' (' = reverse) so reverses the whole array once, to get the 2 slices into their correct slot and reverses each slice separately to get the correct order
+
+
 
 ## Problem Description
 
