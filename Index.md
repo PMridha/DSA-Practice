@@ -9,3 +9,6 @@ All solved problems organized by pattern/category.
 
 ## Math & Geometry
 - [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
+
+## Two Pointers
+- [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
