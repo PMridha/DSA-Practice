@@ -11,4 +11,5 @@ All solved problems organized by pattern/category.
 - [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
 
 ## Two Pointers
+- [Move Zeroes](./LeetCode/Easy/Move%20Zeroes) - *Easy*
 - [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
